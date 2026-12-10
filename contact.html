@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="札幌のピラティス＆ヨガスタジオ & Rilly。お申し込みフォーム。">
+  <title>お申し込み | & Rilly | Pilates & Yoga Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="& Rilly トップへ"><span>&</span> Rilly<small>PILATES & YOGA STUDIO</small></a>
+    <nav class="navigation" aria-label="メインナビゲーション">
+      <a href="index.html#about"></a>
+      <a href="index.html#lessons">レッスン</a>
+      <a href="index.html#price">料金</a>
+      <a href="index.html#access">アクセス</a>
+      <a class="nav-cta" href="#contact-form">お問い合わせ <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-page-hero">
+      <div class="container">
+        <h1>お申し込み・お問い合わせ</h1>
+        <p>以下のフォームにご記入ください。<br>送信後、担当者からご連絡させていただきます。</p>
+      </div>
+    </section>
+
+    <section id="contact-form" class="contact-form-section">
+      <div class="container">
+        <form class="contact-form" aria-label="お申し込みフォーム">
+          <div class="form-group">
+            <label for="name">お名前 <span aria-label="必須">*</span></label>
+            <input type="text" id="name" name="name" required placeholder="山田 太郎">
+          </div>
+          <div class="form-group">
+            <label for="email">メールアドレス <span aria-label="必須">*</span></label>
+            <input type="email" id="email" name="email" required placeholder="example@email.com">
+          </div>
+          <div class="form-group">
+            <label for="phone">電話番号</label>
+            <input type="tel" id="phone" name="phone" placeholder="090-0000-0000">
+          </div>
+          <div class="form-group">
+            <label for="plan">ご興味のあるプラン <span aria-label="必須">*</span></label>
+            <select id="plan" name="plan" required>
+              <option value="">選択してください</option>
+              <option value="diamond">Diamond - 通い放題プラン</option>
+              <option value="ruby">Ruby - 平日限定プラン</option>
+              <option value="pearl">Pearl - 月4回プラン</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">ご質問・ご要望</label>
+            <textarea id="message" name="message" rows="5" placeholder="お気軽にお聞きください"></textarea>
+          </div>
+          <button type="submit" class="button button-submit">送信する</button>
+          <p class="form-note">※このフォームは仮です。送信内容は保存されません。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="index.html"><span>&</span> Rilly<small>PILATES & YOGA STUDIO</small></a>
+    <p>© & Rilly. All rights reserved.</p><a href="index.html">BACK TO TOP ↑</a>
+  </footer>
+</body>
+
+</html>

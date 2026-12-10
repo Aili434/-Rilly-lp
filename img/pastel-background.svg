@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="gold" width="172" height="144" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <circle cx="12" cy="12" r="2" fill="#c6a253" opacity=".6"/>
+      <circle cx="30" cy="26" r="1.5" fill="#d8b962" opacity=".65"/>
+      <circle cx="50" cy="8" r="3" fill="#c9a754" opacity=".5"/>
+      <circle cx="64" cy="37" r="1.5" fill="#d1ad51" opacity=".65"/>
+      <circle cx="78" cy="16" r="2.5" fill="#c6a253" opacity=".5"/>
+      <circle cx="103" cy="46" r="2" fill="#d8b962" opacity=".6"/>
+      <circle cx="123" cy="29" r="1" fill="#c6a253" opacity=".7"/>
+      <circle cx="150" cy="55" r="2.5" fill="#d1ad51" opacity=".5"/>
+      <circle cx="23" cy="91" r="1.5" fill="#d8b962" opacity=".55"/>
+      <circle cx="94" cy="111" r="2" fill="#c6a253" opacity=".55"/>
+      <circle cx="155" cy="118" r="1.5" fill="#c6a253" opacity=".55"/>
+    </pattern>
+    <linearGradient id="wash" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f8f3fa"/>
+      <stop offset=".48" stop-color="#e7dff0"/>
+      <stop offset="1" stop-color="#f8f4fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#wash)"/>
+  <path d="M0 0h650C430 110 310 180 0 340Z" fill="#cfe9f3" opacity=".9"/>
+  <path d="M0 330C250 240 535 160 900 85L1200 0v180C810 235 480 370 0 510Z" fill="#ded3ec" opacity=".8"/>
+  <path d="M0 515C350 455 680 280 1200 250v125C710 440 395 590 0 665Z" fill="#fff" opacity=".78"/>
+  <path d="M-30 810C320 740 630 520 1230 470v220C750 705 385 875-30 1000Z" fill="#d5f1ed" opacity=".8"/>
+  <path d="M0 930C340 805 770 720 1200 675v155C800 890 405 1000 0 1130Z" fill="#fff" opacity=".7"/>
+  <path d="M0 1120c320-95 600-180 1200-225v705H0Z" fill="#ddd3ec" opacity=".72"/>
+  <path d="M0 1330c300-75 680-235 1200-245v105c-520 15-855 170-1200 255Z" fill="#fff" opacity=".6"/>
+  <path d="M450 0h750v390C1000 400 780 320 620 195Z" fill="url(#gold)" opacity=".8"/>
+  <path d="M0 760c220-35 375-90 600-125v190C390 875 205 960 0 985Z" fill="url(#gold)" opacity=".7"/>
+  <path d="M720 1070c150-40 320-70 480-70v200c-180 0-330 35-480 80Z" fill="url(#gold)" opacity=".55"/>
+</svg>

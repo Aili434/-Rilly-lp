@@ -1,0 +1,1133 @@
+@charset "UTF-8";
+
+:root {
+    --ink: #39323e;
+    --muted: #756b79;
+    --paper: #f9f7fa;
+    --cream: #f1eaf4;
+    --green: #a082b1;
+    --dark: #755788;
+    --line: #e4dae8
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+    font-size: 14px;
+    line-height: 1.9;
+    letter-spacing: .06em
+}
+
+img {
+    display: block;
+    max-width: 100%
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+button {
+    font: inherit
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #8a5ba0;
+    outline-offset: 4px
+}
+
+.site-header {
+    height: 86px;
+    padding: 0 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #faf7fb
+}
+
+.brand {
+    font-family: Georgia, serif;
+    font-size: 37px;
+    line-height: 1;
+    letter-spacing: .02em;
+    white-space: nowrap
+}
+
+.brand span {
+    font-style: italic;
+    color: #ec2c83
+}
+
+.brand small {
+    display: block;
+    margin-top: 7px;
+    font: 8px Arial, sans-serif;
+    letter-spacing: .18em
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    font-family: Georgia, serif
+}
+
+.navigation a:not(.nav-cta):hover {
+    color: #ec2c83
+}
+
+.nav-cta {
+    padding: 13px 22px;
+    background: #9a919d;
+    color: white
+}
+
+.nav-cta span {
+    margin-left: 15px
+}
+
+.hero {
+    position: relative;
+    height: 90vh;
+    min-height: 560px;
+    max-height: 1000px;
+    color: #ec2c83;
+    overflow: hidden
+}
+
+.main-image {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(255, 220, 232, .24), rgba(255, 220, 232, .24)), linear-gradient(90deg, rgba(54, 37, 62, .2), rgba(62, 43, 69, 0) 85%), linear-gradient(0deg, rgba(50, 34, 58, .1), transparent 30%)
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-48%)
+}
+
+.eyebrow {
+    margin: 0 0 18px;
+    color: #82638d;
+    font: 10px/1.5 Arial, sans-serif;
+    letter-spacing: .2em;
+    font-weight: 700
+}
+
+.eyebrow.light {
+    color: #f0e2f5
+}
+
+.hero h1 {
+    margin: 0;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: clamp(42px, 5vw, 76px);
+    font-weight: 500;
+    line-height: 1.55;
+    letter-spacing: .12em
+}
+
+.hero-description {
+    margin: 26px 0 35px;
+    font-size: 14px;
+    line-height: 2.2
+}
+
+.button {
+    display: inline-flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    min-width: 215px;
+    padding: 15px 20px;
+    font-size: 12px;
+    font-weight: 700
+}
+
+.button-light {
+    background: #fff;
+    color: var(--ink)
+}
+
+.button-dark {
+    background: var(--dark);
+    color: #fff
+}
+
+.button:hover,
+.nav-cta:hover {
+    opacity: .82
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 6%;
+    right: 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font: 9px Arial, sans-serif;
+    letter-spacing: .18em
+}
+
+.hero-bottom a span {
+    margin-left: 10px;
+    font-size: 16px
+}
+
+.container {
+    width: min(1120px, 88%);
+    margin: 0 auto
+}
+
+.section {
+    padding: 120px 0
+}
+
+.intro {
+    text-align: center;
+    padding: 5px 0 125px
+}
+
+.intro h2,
+.contact h2 {
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: clamp(24px, 2.4vw, 36px);
+    font-weight: 500;
+    line-height: 1.8;
+    letter-spacing: .11em
+}
+
+.intro>p:last-child {
+    margin: 30px 0 0;
+    line-height: 2.3;
+    color: #625669
+}
+
+.about {
+    background: #e4d8df;
+    text-align: center
+}
+
+.about .philosophy-box {
+    margin-left: auto;
+    margin-right: auto
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 45px
+}
+
+.philosophy-text {
+    text-align: right;
+    padding-left: 20px
+}
+
+.philosophy-label {
+    margin: 0;
+    font: 12px system-ui, -apple-system, sans-serif;
+    text-transform: uppercase;
+    color: #806889;
+    letter-spacing: .05em;
+    margin-bottom: 8px
+}
+
+.philosophy-values {
+    margin: 0;
+    font: 14px Georgia, serif;
+    color: #2b2b2b;
+    line-height: 1.5
+}
+
+.display-title {
+    margin: 0;
+    font: normal clamp(48px, 5vw, 68px)/1 Georgia, serif;
+    letter-spacing: -.03em
+}
+
+.display-title em {
+    font-weight: normal;
+    color: inherit;
+    font-style: normal
+}
+
+.heading-note {
+    font: italic 16px Georgia, serif;
+    color: #806889
+}
+
+.heading-note span {
+    padding: 0 8px;
+    color: #ba9bc2
+}
+
+.mission-grid,
+.lesson-grid,
+.price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px
+}
+
+.image-frame,
+.lesson-image {
+    position: relative;
+    overflow: hidden;
+    background: #ddd0e5
+}
+
+.image-frame img,
+.lesson-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover
+}
+
+.mission-image {
+    aspect-ratio: 4/3
+}
+
+.mission-image span {
+    position: absolute;
+    bottom: 12px;
+    left: 18px;
+    color: white;
+    font: italic 24px Georgia, serif
+}
+
+.card-kicker {
+    margin: 25px 0 10px;
+    color: #83658f;
+    font: 10px Arial, sans-serif;
+    letter-spacing: .15em;
+    font-weight: bold
+}
+
+.mission-card h3,
+.lesson-card h4 {
+    margin: 0 0 15px;
+    font-size: 16px;
+    line-height: 1.8;
+    letter-spacing: .06em
+}
+
+.mission-card>p:last-child,
+.lesson-card>p:last-child {
+    margin: 0;
+    color: #5f5463;
+    font-size: 12px;
+    line-height: 2.1
+}
+
+.lessons {
+    background: linear-gradient(rgba(250, 248, 251, .72), rgba(250, 248, 251, .85)), url("../img/pastel-background.svg") center center / cover no-repeat
+}
+
+.lesson-heading {
+    margin-bottom: 70px
+}
+
+.lesson-heading>p,
+.lesson-group-heading>p {
+    color: #6b5c70;
+    font-size: 12px
+}
+
+.lesson-group+.lesson-group {
+    margin-top: 100px
+}
+
+.lesson-group-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 26px;
+    border-bottom: 1px solid #d5c4db;
+    padding-bottom: 20px
+}
+
+.lesson-group-heading .eyebrow {
+    margin-bottom: 9px
+}
+
+.lesson-group-heading h3 {
+    margin: 0;
+    font: normal 42px/1 Georgia, serif
+}
+
+.lesson-group-heading h3 span {
+    margin-left: 12px;
+    font: 11px sans-serif;
+    color: #806e83
+}
+
+.lesson-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4/3;
+    border: 0;
+    padding: 0;
+    cursor: pointer
+}
+
+.lesson-image img {
+    transition: transform .4s
+}
+
+.lesson-image:hover img {
+    transform: scale(1.05)
+}
+
+.image-action {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    display: grid;
+    place-items: center
+}
+
+.photo-note {
+    margin: 35px 0 0;
+    font-size: 11px;
+    color: #746478
+}
+
+.center-heading {
+    text-align: center;
+    margin-bottom: 55px
+}
+
+.center-heading>p:last-child {
+    margin: 25px 0 0;
+    color: #0a0a0a
+}
+
+.pricing {
+    background: linear-gradient(135deg, #f8f8f9, #e7e5e9 50%, #f9f8fa)
+}
+
+.price-grid {
+    gap: 16px
+}
+
+.price-card {
+    padding: 38px 30px;
+    background: rgba(255, 255, 255, .82);
+    text-align: center;
+    border: 1px solid #eee8f0
+}
+
+.price-card.featured {
+    background: #fff
+}
+
+.price-card:nth-child(1) {
+    background: #fff;
+    border-color: #fff
+}
+
+.price-card:nth-child(3) {
+    background: #fff;
+    border-color: #fff
+}
+
+.plan-type {
+    margin: 0;
+    color: #040404;
+    font-size: 11px
+}
+
+.price-card h3 {
+    margin: 14px 0 18px;
+    font: normal 43px Georgia, serif;
+    color: #742b98
+    
+}
+
+.price-card:nth-child(2) h3 {
+    color: #cb3470e8
+}
+
+.price-card:nth-child(3) h3 {
+    color: #329430
+}
+
+.price {
+    margin: 0;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #e5dce8;
+    font: normal 34px Georgia, serif
+}
+
+.price span {
+    font-size: 20px
+}
+
+.price small {
+    font: 12px sans-serif
+}
+
+.plan-description {
+    margin: 24px 0 0;
+    font-size: 12px;
+    color: #6b5c70;
+    line-height: 2
+}
+
+.included {
+    text-align: center;
+    margin: 35px 0 0;
+    color: #685d6b;
+    font-size: 17px
+}
+
+.access {
+    background: #e4d8df
+}
+
+.access-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center
+}
+
+.access-lead {
+    margin: 35px 0;
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: 22px;
+    line-height: 1.8
+}
+
+.address-label {
+    margin: 0 0 8px;
+    font: 10px Arial, sans-serif;
+    letter-spacing: .17em;
+    color: #806889
+}
+
+address {
+    font-style: normal;
+    line-height: 2
+}
+
+.address-note {
+    font-size: 11px;
+    color: #756779
+}
+
+.access-visual {
+    min-height: 320px;
+    background: #d4c6d7;
+    overflow: hidden
+}
+
+.access-visual img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover
+}
+
+.contact {
+    padding: 85px 0;
+    background: #9a919d;
+    color: white
+}
+
+.contact-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px
+}
+
+.contact h2 {
+    margin: 0
+}
+
+.contact-inner>div>p:last-child {
+    font-size: 12px;
+    color: #f1e7f2
+}
+
+.contact-status {
+    width: min(360px, 100%);
+    padding: 25px 28px;
+    border: 1px solid #d9c7de
+}
+
+.contact-status span,
+.contact-status small,
+.contact-status strong {
+    display: block
+}
+
+.contact-status span {
+    font: 10px Arial, sans-serif;
+    letter-spacing: .2em;
+    color: #eee1f0
+}
+
+.contact-status strong {
+    margin: 12px 0 5px;
+    font-size: 14px
+}
+
+.contact-status small {
+    font-size: 11px;
+    color: #f0e5f1
+}
+
+.contact-form {
+    width: min(400px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .05em
+}
+
+.form-group label span {
+    color: #ffa6d1;
+    margin-left: 4px
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 12px 14px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-family: inherit;
+    font-size: 13px
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.6)
+}
+
+.form-group select {
+    cursor: pointer;
+    color-scheme: dark
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px
+}
+
+.contact-form button {
+    padding: 14px 28px;
+    background: #ec2c83;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px
+}
+
+.contact-form button:hover {
+    background: #d41f6d
+}
+
+.form-note {
+    font-size: 11px;
+    color: #f0e5f1;
+    text-align: center;
+    margin-top: 5px
+}
+
+.contact-cta {
+    display: flex;
+    justify-content: center
+}
+
+.contact-page-hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #e4d8df 0%, #f0e5f1 100%);
+    text-align: center
+}
+
+.contact-page-hero h1 {
+    margin: 0 0 20px;
+    font: normal clamp(36px, 5vw, 56px)/1.2 Georgia, serif;
+    color: #2b2b2b
+}
+
+.contact-page-hero p {
+    margin: 0;
+    font-size: 15px;
+    color: #625669;
+    line-height: 1.8
+}
+
+.contact-form-section {
+    padding: 80px 0;
+    background: white
+}
+
+.contact-form-section .container {
+    max-width: 500px
+}
+
+.button-submit {
+    padding: 14px 28px;
+    background: #ec2c83;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+    width: 100%;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.button-submit:hover {
+    background: #d41f6d
+}
+
+.button-primary {
+    padding: 13px 26px;
+    background: #ec2c83;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center
+}
+
+.button-primary:hover {
+    background: #d41f6d
+}
+
+.footer {
+    padding: 40px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #faf7fb
+}
+
+.footer p,
+.footer>a:last-child {
+    font: 10px Arial, sans-serif;
+    letter-spacing: .1em;
+    color: #817487
+}
+
+.modal {
+    position: fixed;
+    max-width: calc(100% - 32px);
+    max-height: calc(100% - 32px);
+    padding: 0;
+    border: 0;
+    color: var(--ink);
+    background: var(--paper);
+    box-shadow: 0 20px 70px #0003
+}
+
+.modal[open] {
+    animation: modal-in .35s ease both
+}
+
+.modal::backdrop {
+    background: rgba(48, 34, 52, .65)
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 1;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    background: #fff;
+    color: var(--ink);
+    font: 28px/1 Arial, sans-serif;
+    cursor: pointer
+}
+
+.lesson-modal {
+    width: 650px
+}
+
+.lesson-modal>img {
+    width: 100%;
+    max-height: 48vh;
+    aspect-ratio: 16/9;
+    object-fit: cover
+}
+
+.modal-body {
+    padding: 30px 36px 36px
+}
+
+.modal-body h2 {
+    margin: 0 0 12px;
+    font-size: 21px
+}
+
+.modal-body>p:last-child {
+    margin: 0;
+    color: #625669
+}
+
+.campaign-modal {
+    width: 510px;
+    text-align: center
+}
+
+.campaign-content {
+    padding: 55px 35px;
+    background: linear-gradient(rgba(250, 247, 251, .75), rgba(250, 247, 251, .85)), url("../img/pastel-background.svg") center / cover
+}
+
+.campaign-intro {
+    font-size: 12px
+}
+
+.campaign-content h2 {
+    font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    font-size: clamp(23px, 5vw, 32px);
+    font-weight: 500;
+    line-height: 1.7
+}
+
+.campaign-content h2 span {
+    color: #a075b1;
+    font-family: Georgia, serif
+}
+
+.campaign-date {
+    margin: 25px 0;
+    font-weight: 700;
+    color: #8a638f
+}
+
+.campaign-note {
+    margin: 12px 0 0;
+    font-size: 11px;
+    color: #6b5c70
+}
+
+@keyframes modal-in {
+    from {
+        opacity: 0;
+        transform: translateY(15px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@media(max-width:800px) {
+    .site-header {
+        height: auto;
+        min-height: 75px;
+        padding: 15px 6%;
+        gap: 15px;
+        flex-wrap: wrap
+    }
+
+    .navigation {
+        gap: 15px;
+        overflow-x: auto;
+        width: 100%;
+        padding-bottom: 3px;
+        white-space: nowrap
+    }
+
+    .nav-cta {
+        padding: 8px 12px
+    }
+
+    .hero {
+        min-height: 520px
+    }
+
+    .hero-content {
+        left: 6%
+    }
+
+    .section {
+        padding: 80px 0
+    }
+
+    .intro {
+        padding-bottom: 80px
+    }
+
+    .mission-grid,
+    .lesson-grid {
+        gap: 18px
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 12px
+    }
+
+    .philosophy-text {
+        text-align: left;
+        padding-left: 0
+    }
+
+    .heading-note {
+        margin: 0
+    }
+
+    .lesson-group+.lesson-group {
+        margin-top: 75px
+    }
+
+    .access-layout {
+        gap: 35px
+    }
+
+    .price-card {
+        padding: 30px 15px
+    }
+}
+
+@media(max-width:600px) {
+    html {
+        scroll-padding-top: 20px
+    }
+
+    .hero {
+        height: 75vh
+    }
+
+    .main-image {
+        object-position: 30% center
+    }
+
+    .hero-content {
+        top: 5%;
+        transform: none
+    }
+
+    .section {
+        padding: 60px 0
+    }
+
+    .intro {
+        padding-bottom: 60px
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 8vw, 33px);
+        line-height: 1.4
+    }
+
+    .hero-description {
+        font-size: 12px;
+        margin: 16px 0 24px
+    }
+
+    .desktop-only {
+        display: none
+    }
+
+    .intro h2 {
+        font-size: 23px
+    }
+
+    .intro>p:last-child {
+        font-size: 12px
+    }
+
+    .mission-grid,
+    .lesson-grid,
+    .price-grid,
+    .access-layout {
+        grid-template-columns: 1fr
+    }
+
+    .mission-grid,
+    .lesson-grid {
+        gap: 40px
+    }
+
+    .mission-image,
+    .lesson-image {
+        aspect-ratio: 16/10
+    }
+
+    .display-title {
+        font-size: clamp(32px, 7vw, 48px)
+    }
+
+    .philosophy-label {
+        font-size: 11px
+    }
+
+    .philosophy-values {
+        font-size: 13px
+    }
+
+    .lesson-group-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 8px
+    }
+
+    .lesson-group-heading>p {
+        margin: 0
+    }
+
+    .price-grid {
+        gap: 12px
+    }
+
+    .price-card {
+        padding: 30px
+    }
+
+    .access-visual {
+        min-height: 240px
+    }
+
+    .contact-inner {
+        align-items: start;
+        flex-direction: column
+    }
+
+    .contact-page-hero {
+        padding: 60px 0
+    }
+
+    .contact-page-hero h1 {
+        font-size: clamp(28px, 5vw, 36px)
+    }
+
+    .contact-page-hero p {
+        font-size: 13px
+    }
+
+    .contact-form-section {
+        padding: 60px 0
+    }
+
+    .footer {
+        align-items: start;
+        flex-wrap: wrap
+    }
+
+    .footer .brand {
+        width: 100%
+    }
+
+    .footer p,
+    .footer>a:last-child {
+        font-size: 9px
+    }
+
+    .campaign-content {
+        padding: 50px 25px 35px
+    }
+}
+
+.lesson-image--wide img {
+    object-fit: cover;
+    object-position: center 25%;
+    transform: scale(0.85);
+}
+
+.intensity-rating {
+    margin: 8px 0 12px;
+    font-size: 16px;
+    letter-spacing: .08em;
+}
+
+.intensity-rating .star {
+    color: #c5b3d1;
+}
+
+.intensity-rating .star.filled {
+    color: #9e6db0;
+}
+
+.intensity-rating .star.half-filled {
+    background: linear-gradient(90deg, #9e6db0 50%, #c5b3d1 50%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important
+    }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#c5b6d5"/>
+      <stop offset="1" stop-color="#e5ddef"/>
+    </linearGradient>
+    <linearGradient id="shape" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#d4edf0"/>
+      <stop offset="1" stop-color="#c6b7d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#background)"/>
+  <circle cx="925" cy="210" r="220" fill="#fff" opacity=".35"/>
+  <path d="M0 690C250 490 370 550 560 670s350 110 640-130v360H0Z" fill="url(#shape)" opacity=".8"/>
+  <path d="M0 780c260-125 405-85 590 5s370 50 610-70v185H0Z" fill="#fff" opacity=".35"/>
+  <text x="600" y="460" text-anchor="middle" fill="#fff" opacity=".7" font-family="Georgia, serif" font-size="24" letter-spacing="7">PHOTO COMING SOON</text>
+</svg>
